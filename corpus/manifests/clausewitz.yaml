@@ -1,0 +1,16 @@
+id: clausewitz
+name: Carl von Clausewitz
+author_dates:
+- 1780
+- 1831
+aliases_in_catalog:
+- Clausewitz
+- Carl von Clausewitz
+works:
+- title: On War
+  type: book
+  source: gutenberg
+  ref: '1946'
+  translator: J. J. Graham
+  year: 1873
+  max_words: 80000

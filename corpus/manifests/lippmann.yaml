@@ -1,0 +1,15 @@
+id: lippmann
+name: Walter Lippmann
+author_dates:
+- 1889
+- 1974
+aliases_in_catalog:
+- Lippmann
+- Walter Lippmann
+works:
+- title: Public Opinion
+  type: book
+  source: gutenberg
+  ref: '6456'
+  year: 1922
+  max_words: 80000

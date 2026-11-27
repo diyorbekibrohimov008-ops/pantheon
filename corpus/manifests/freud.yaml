@@ -1,0 +1,29 @@
+id: freud
+name: Sigmund Freud
+author_dates: [1856, 1939]
+aliases_in_catalog:
+  - "Freud, Sigmund"
+works:
+  - title: The Interpretation of Dreams
+    type: book
+    source: gutenberg
+    ref: "66048"
+    translator: A. A. Brill
+    year: 1913
+  - title: A General Introduction to Psychoanalysis
+    type: book
+    source: gutenberg
+    ref: "38219"
+    year: 1920
+  - title: Totem and Taboo
+    type: book
+    source: gutenberg
+    ref: "41214"
+    translator: A. A. Brill
+    year: 1918
+  - title: Dream Psychology
+    type: book
+    source: gutenberg
+    ref: "15489"
+    translator: M. D. Eder
+    year: 1920

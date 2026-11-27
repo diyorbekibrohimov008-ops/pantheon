@@ -1,0 +1,15 @@
+id: thucydides
+name: Thucydides
+author_dates:
+- -460
+- -400
+aliases_in_catalog:
+- Thucydides
+works:
+- title: The History of the Peloponnesian War
+  type: book
+  source: gutenberg
+  ref: '7142'
+  translator: Richard Crawley
+  year: 1874
+  max_words: 180000

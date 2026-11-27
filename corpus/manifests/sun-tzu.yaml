@@ -1,0 +1,15 @@
+id: sun-tzu
+name: Sun Tzu (Sunzi)
+author_dates:
+- -544
+- -496
+aliases_in_catalog:
+- Sun Tzu
+- Sunzi
+works:
+- title: The Art of War
+  type: book
+  source: gutenberg
+  ref: '132'
+  translator: Lionel Giles
+  year: 1910

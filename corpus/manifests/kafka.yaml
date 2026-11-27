@@ -1,0 +1,39 @@
+id: kafka
+name: Franz Kafka
+author_dates:
+- 1883
+- 1924
+aliases_in_catalog:
+- Kafka
+- Franz Kafka
+works:
+- title: Metamorphosis
+  type: book
+  source: gutenberg
+  ref: '5200'
+  translator: David Wyllie
+  year: 2002
+- title: The Trial
+  type: book
+  source: gutenberg
+  ref: '7849'
+  translator: David Wyllie
+  year: 2003
+  max_words: 70000
+- title: Letter to His Father
+  original_title: Brief an den Vater
+  type: letters
+  source: wikisource
+  ref: Brief an den Vater
+  lang: de
+  wikisource_lang: de
+  max_words: 20000
+  translator: TranslateGemma 4B (from German)
+- title: Contemplation (Betrachtung)
+  original_title: Betrachtung
+  type: book
+  source: gutenberg
+  ref: '23532'
+  lang: de
+  max_words: 15000
+  translator: TranslateGemma 4B (from German)

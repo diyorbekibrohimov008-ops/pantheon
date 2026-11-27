@@ -1,0 +1,23 @@
+id: ahmad-yassaviy
+name: Xoja Ahmad Yassaviy
+author_dates: [1093, 1166]
+aliases_in_catalog:
+  - "Khoja Ahmad Yasawi"
+  - "Ahmed Yesevi"
+  - "Ahmad Yassaviy"
+works:
+  - title: "Divan-i Hikmet (Book of Wisdom)"
+    original_title: "Divan-ı Hikmet"
+    type: poem
+    source: archive
+    ref: "DivanIHikmetHocaAhmetYeseviKopya"
+    lang: tr
+    max_words: 20000
+    translator: "TranslateGemma 4B (from Turkish edition)"
+  - title: "Ahmed Yesevi: Teachings and Hikmats"
+    type: book
+    source: archive
+    ref: "Yesevin.tosun"
+    lang: tr
+    max_words: 15000
+    translator: "TranslateGemma 4B (from Turkish edition)"

@@ -1,0 +1,24 @@
+id: tesla
+name: Nikola Tesla
+author_dates:
+- 1856
+- 1943
+aliases_in_catalog:
+- Tesla
+- Nikola Tesla
+works:
+- title: Experiments with Alternate Currents of High Potential and High Frequency
+  type: paper
+  source: gutenberg
+  ref: '13476'
+  year: 1892
+- title: My Inventions
+  type: book
+  source: wikisource
+  ref: My_Inventions
+  year: 1919
+- title: The Problem of Increasing Human Energy
+  type: essay
+  source: wikisource
+  ref: The_Problem_of_Increasing_Human_Energy
+  year: 1900

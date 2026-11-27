@@ -1,0 +1,28 @@
+id: musashi
+name: Miyamoto Musashi
+author_dates:
+- 1584
+- 1645
+aliases_in_catalog:
+- Musashi
+- Miyamoto Musashi
+works:
+- title: The Book of Five Rings (Go Rin No Sho)
+  original_title: 五輪書
+  type: book
+  source: archive
+  ref: pdfy-eJsc0BWsJFPlmB7O
+  year: 1645
+- title: Dokkodo (The Path of Aloneness)
+  original_title: 獨行道
+  type: essay
+  source: wikisource
+  ref: 獨行道
+  lang: ja
+  wikisource_lang: ja
+  max_words: 5000
+  translator: TranslateGemma 4B (from Japanese)
+- title: Private Texts
+  type: book
+  source: private
+  ref: musashi

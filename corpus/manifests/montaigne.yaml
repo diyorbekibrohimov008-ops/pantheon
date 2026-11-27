@@ -1,0 +1,27 @@
+id: montaigne
+name: Michel de Montaigne
+author_dates:
+- 1533
+- 1592
+aliases_in_catalog:
+- Montaigne
+- Michel de Montaigne
+works:
+- title: Essays of Michel de Montaigne — Volume 01
+  type: essay
+  source: gutenberg
+  ref: '3581'
+  translator: Charles Cotton
+  year: 1685
+- title: Essays of Michel de Montaigne — Volume 02
+  type: essay
+  source: gutenberg
+  ref: '3582'
+  translator: Charles Cotton
+  year: 1685
+- title: Essays of Michel de Montaigne — Volume 03
+  type: essay
+  source: gutenberg
+  ref: '3583'
+  translator: Charles Cotton
+  year: 1685

@@ -1,0 +1,22 @@
+id: xenophon
+name: Xenophon
+author_dates:
+- -430
+- -354
+aliases_in_catalog:
+- Xenophon
+works:
+- title: Anabasis
+  type: book
+  source: gutenberg
+  ref: '1170'
+  translator: H. G. Dakyns
+  year: 1897
+  max_words: 50000
+- title: 'Cyropaedia: The Education of Cyrus'
+  type: book
+  source: gutenberg
+  ref: '2085'
+  translator: H. G. Dakyns
+  year: 1897
+  max_words: 40000

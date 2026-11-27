@@ -1,0 +1,17 @@
+id: jfk
+name: John F. Kennedy
+author_dates:
+- 1917
+- 1963
+aliases_in_catalog:
+- JFK
+- John F. Kennedy
+- John Kennedy
+- President Kennedy
+works:
+- title: Presidential Speeches
+  type: speech
+  source: millercenter
+  ref: miller
+  president: John F. Kennedy
+  max_words: 120000

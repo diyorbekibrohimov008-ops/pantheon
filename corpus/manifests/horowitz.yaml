@@ -1,0 +1,13 @@
+id: horowitz
+name: Ben Horowitz
+author_dates:
+- 1966
+- null
+aliases_in_catalog:
+- Ben Horowitz
+- Horowitz
+works:
+- title: Private Texts
+  type: book
+  source: private
+  ref: horowitz

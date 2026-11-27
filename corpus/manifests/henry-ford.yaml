@@ -1,0 +1,16 @@
+id: henry-ford
+name: Henry Ford
+author_dates:
+- 1863
+- 1947
+aliases_in_catalog:
+- Ford
+- Henry Ford
+works:
+- title: My Life and Work
+  type: book
+  source: gutenberg
+  ref: '7213'
+  year: 1922
+  max_words: 80000
+  note: Co-authored with Samuel Crowther

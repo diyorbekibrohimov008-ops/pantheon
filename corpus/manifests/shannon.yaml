@@ -1,0 +1,19 @@
+id: shannon
+name: Claude Shannon
+author_dates:
+- 1916
+- 2001
+aliases_in_catalog:
+- Shannon
+- Claude Shannon
+works:
+- title: A Mathematical Theory of Communication (1948)
+  type: paper
+  source: url
+  ref: https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf
+  year: 1948
+  format: pdf
+- title: Private Texts
+  type: paper
+  source: private
+  ref: shannon

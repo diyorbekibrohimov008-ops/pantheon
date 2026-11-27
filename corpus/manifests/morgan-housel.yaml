@@ -1,0 +1,15 @@
+id: morgan-housel
+name: Morgan Housel
+author_dates:
+- 1984
+- null
+aliases_in_catalog:
+- Morgan Housel
+- Housel
+works:
+- title: Collaborative Fund Blog Essays
+  type: essay
+  source: index
+  ref: https://collabfund.com/blog/authors/morgan/
+  link_pattern: /blog/[a-z0-9-]+/?$
+  max_words: 80000

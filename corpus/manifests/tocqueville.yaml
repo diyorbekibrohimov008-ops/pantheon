@@ -1,0 +1,31 @@
+id: tocqueville
+name: Alexis de Tocqueville
+author_dates:
+- 1805
+- 1859
+aliases_in_catalog:
+- Tocqueville
+- Alexis de Tocqueville
+works:
+- title: Democracy in America — Volume 1
+  type: book
+  source: gutenberg
+  ref: '815'
+  translator: Henry Reeve
+  year: 1835
+  max_words: 100000
+- title: Democracy in America — Volume 2
+  type: book
+  source: gutenberg
+  ref: '816'
+  translator: Henry Reeve
+  year: 1840
+  max_words: 80000
+- title: The Old Regime and the Revolution
+  original_title: L'Ancien Régime et la Révolution
+  type: book
+  source: archive
+  ref: oldregimeandrev00tocqgoog
+  translator: John Bonner
+  year: 1856
+  max_words: 100000

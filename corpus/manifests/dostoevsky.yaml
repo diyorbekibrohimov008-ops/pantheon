@@ -1,0 +1,44 @@
+id: dostoevsky
+name: Fyodor Dostoevsky
+author_dates:
+- 1821
+- 1881
+aliases_in_catalog:
+- Dostoevsky
+- Fyodor Dostoevsky
+- Dostoyevsky
+works:
+- title: Notes from the Underground
+  type: book
+  source: gutenberg
+  ref: '600'
+  translator: Constance Garnett
+  year: 1918
+- title: Crime and Punishment
+  type: book
+  source: gutenberg
+  ref: '2554'
+  translator: Constance Garnett
+  year: 1914
+  max_words: 100000
+- title: The Brothers Karamazov
+  type: book
+  source: gutenberg
+  ref: '28054'
+  translator: Constance Garnett
+  year: 1912
+  max_words: 180000
+- title: The Idiot
+  type: book
+  source: gutenberg
+  ref: '2638'
+  translator: Eva Martin
+  year: 1915
+  max_words: 120000
+- title: The Possessed (Demons)
+  type: book
+  source: gutenberg
+  ref: '8117'
+  translator: Constance Garnett
+  year: 1916
+  max_words: 120000

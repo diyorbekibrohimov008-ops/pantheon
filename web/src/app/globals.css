@@ -1,0 +1,182 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: var(--font-newsreader), Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+
+  --color-canvas: var(--p-bg);
+  --color-surface: var(--p-surface);
+  --color-elevated: var(--p-elevated);
+  --color-rule: var(--p-border);
+  --color-ink: var(--p-ink);
+  --color-muted: var(--p-muted);
+  --color-brass: var(--p-brass);
+  --color-brass-hover: var(--p-brass-hover);
+  --color-brass-fg: var(--p-brass-fg);
+  --color-slate-ink: var(--p-slate);
+}
+
+/* Midnight Vellum (Default Dark Archival Study) */
+:root,
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --p-bg: #11151e;
+  --p-surface: #171c27;
+  --p-elevated: #1e2433;
+  --p-border: #272f40;
+  --p-ink: #e8e3d8;
+  --p-muted: #98a1b0;
+  --p-brass: #c89d54;
+  --p-brass-hover: #d6ac64;
+  --p-brass-fg: #11151e;
+  --p-slate: #5389ad;
+  --p-header-bg: rgba(17, 21, 30, 0.9);
+  --p-hero-aura: radial-gradient(ellipse 56% 44% at 50% 52%, rgba(200, 157, 84, 0.11), rgba(83, 137, 173, 0.06) 48%, transparent 76%);
+  --p-paper-shadow: 0 2px 6px rgba(0, 0, 0, 0.28), 0 18px 42px -18px rgba(0, 0, 0, 0.65);
+  --p-composer-shadow: 0 4px 16px rgba(0, 0, 0, 0.34), 0 16px 40px -16px rgba(0, 0, 0, 0.55);
+}
+
+/* Sunlit Archival Paper (Warm Museum Reading Room) */
+html[data-theme="light"] {
+  color-scheme: light;
+  --p-bg: #f7f3eb;
+  --p-surface: #f0eadf;
+  --p-elevated: #fdfbf7;
+  --p-border: #ddd3c2;
+  --p-ink: #1d222c;
+  --p-muted: #5f6673;
+  --p-brass: #9a6b20;
+  --p-brass-hover: #7d5516;
+  --p-brass-fg: #fdfbf7;
+  --p-slate: #295b7b;
+  --p-header-bg: rgba(247, 243, 235, 0.9);
+  --p-hero-aura: radial-gradient(ellipse 56% 44% at 50% 52%, rgba(200, 157, 84, 0.19), rgba(164, 196, 224, 0.16) 46%, transparent 76%);
+  --p-paper-shadow: 0 1px 3px rgba(29, 34, 44, 0.06), 0 12px 28px -14px rgba(84, 65, 34, 0.15);
+  --p-composer-shadow: 0 4px 18px rgba(84, 65, 34, 0.08), 0 16px 38px -18px rgba(29, 34, 44, 0.14);
+}
+
+html,
+body {
+  background-color: var(--p-bg);
+  color: var(--p-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Smooth fallback transition when View Transitions API isn't used */
+html.theme-fallback-transition,
+html.theme-fallback-transition * {
+  transition:
+    background-color 360ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 360ms cubic-bezier(0.22, 1, 0.36, 1),
+    color 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 360ms cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+/* Simple, silky 100%-GPU View Transition: old theme stays solid underneath while new theme glides gently into place (zero flash, zero circles) */
+@keyframes pantheon-hold-out {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0.94;
+    transform: scale(0.995);
+  }
+}
+
+@keyframes pantheon-veil-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px) scale(1.005);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+::view-transition-group(root) {
+  animation: none;
+}
+
+::view-transition-old(root) {
+  z-index: 1;
+  animation: pantheon-hold-out 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  mix-blend-mode: normal;
+}
+
+::view-transition-new(root) {
+  z-index: 2;
+  animation: pantheon-veil-in 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  mix-blend-mode: normal;
+}
+
+/* Signature brass horizon lightbar sweeping quietly across top edge during theme change */
+@keyframes pantheon-horizon-sweep {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
+
+.pantheon-horizon-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  pointer-events: none;
+  view-transition-name: none;
+  z-index: 2147483647;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--p-brass) 45%,
+    var(--p-brass-hover) 55%,
+    transparent 100%
+  );
+  box-shadow: 0 0 14px var(--p-brass);
+  animation: pantheon-horizon-sweep 480ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.header-glass {
+  background-color: var(--p-header-bg);
+}
+
+.hero-aura {
+  background-image: var(--p-hero-aura);
+}
+
+.folio-card {
+  box-shadow: var(--p-paper-shadow);
+}
+
+.composer-elevated {
+  box-shadow: var(--p-composer-shadow);
+}
+
+.reading-folio {
+  font-family: var(--font-serif);
+  max-width: 68ch;
+  line-height: 1.75;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

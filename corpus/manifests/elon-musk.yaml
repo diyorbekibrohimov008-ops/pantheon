@@ -1,0 +1,13 @@
+id: elon-musk
+name: Elon Musk
+author_dates:
+- 1971
+- null
+aliases_in_catalog:
+- Elon Musk
+- Musk
+works:
+- title: Private Texts
+  type: speech
+  source: private
+  ref: elon-musk

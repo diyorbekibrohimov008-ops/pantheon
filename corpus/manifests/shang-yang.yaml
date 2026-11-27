@@ -1,0 +1,21 @@
+id: shang-yang
+name: Shang Yang
+author_dates:
+- -390
+- -338
+aliases_in_catalog:
+- Shang Yang
+- Lord Shang
+- Wei Yang
+works:
+- title: The Book of Lord Shang
+  type: book
+  source: archive
+  ref: in.ernet.dli.2015.283023
+  translator: J. J. L. Duyvendak
+  year: 1928
+  max_words: 120000
+- title: Private Texts
+  type: book
+  source: private
+  ref: shang-yang

@@ -1,0 +1,15 @@
+id: rockefeller
+name: John D. Rockefeller
+author_dates:
+- 1839
+- 1937
+aliases_in_catalog:
+- Rockefeller
+- John D. Rockefeller
+- JDR
+works:
+- title: Random Reminiscences of Men and Events
+  type: book
+  source: gutenberg
+  ref: '17090'
+  year: 1909

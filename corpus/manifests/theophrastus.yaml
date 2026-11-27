@@ -1,0 +1,13 @@
+id: theophrastus
+name: Theophrastus
+author_dates:
+- -371
+- -287
+aliases_in_catalog:
+- Theophrastus
+works:
+- title: The Characters of Theophrastus
+  type: book
+  source: gutenberg
+  ref: '58242'
+  year: 1870

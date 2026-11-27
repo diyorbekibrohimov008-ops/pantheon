@@ -1,0 +1,17 @@
+id: leonardo
+name: Leonardo da Vinci
+author_dates:
+- 1452
+- 1519
+aliases_in_catalog:
+- Leonardo
+- Leonardo da Vinci
+- Da Vinci
+works:
+- title: The Notebooks of Leonardo da Vinci (Complete)
+  type: notebook
+  source: gutenberg
+  ref: '5000'
+  translator: Jean Paul Richter
+  year: 1888
+  max_words: 80000

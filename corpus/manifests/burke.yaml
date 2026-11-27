@@ -1,0 +1,20 @@
+id: burke
+name: Edmund Burke
+author_dates:
+- 1729
+- 1797
+aliases_in_catalog:
+- Burke
+- Edmund Burke
+works:
+- title: Reflections on the Revolution in France
+  type: book
+  source: gutenberg
+  ref: '15679'
+  year: 1790
+  max_words: 100000
+- title: Burke's Speech on Conciliation with America
+  type: speech
+  source: gutenberg
+  ref: '5655'
+  year: 1775

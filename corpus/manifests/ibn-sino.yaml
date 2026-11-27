@@ -1,0 +1,28 @@
+id: ibn-sino
+name: Abu Ali ibn Sino
+author_dates: [980, 1037]
+aliases_in_catalog:
+  - "Avicenna"
+  - "Ibn Sina"
+  - "Ibn Sino"
+works:
+  - title: "A Compendium on the Soul (Kitab al-Nafs)"
+    original_title: "رسالة في النفس"
+    type: book
+    source: gutenberg
+    ref: "58186"
+    translator: "Edward Abbott Van Dyck"
+    year: 1906
+  - title: "The Metaphysics of the Healing (Kitab al-Shifa)"
+    original_title: "الإلهيات من كتاب الشفاء"
+    type: book
+    source: archive
+    ref: "the-metaphysics-of-the-book-of-Healing"
+    translator: "Michael E. Marmura"
+    year: 2005
+  - title: "The Canon of Medicine (General Principles)"
+    original_title: "القانون في الطب"
+    type: book
+    source: archive
+    ref: "CanonOfMedicine"
+    max_words: 120000

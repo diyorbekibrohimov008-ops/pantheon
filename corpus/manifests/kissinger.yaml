@@ -1,0 +1,13 @@
+id: kissinger
+name: Henry Kissinger
+author_dates:
+- 1923
+- 2023
+aliases_in_catalog:
+- Kissinger
+- Henry Kissinger
+works:
+- title: Private Texts
+  type: book
+  source: private
+  ref: kissinger

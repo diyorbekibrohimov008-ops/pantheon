@@ -1,0 +1,17 @@
+id: julius-caesar
+name: Julius Caesar
+author_dates:
+- -100
+- -44
+aliases_in_catalog:
+- Caesar
+- Julius Caesar
+- Gaius Julius Caesar
+works:
+- title: De Bello Gallico and Other Commentaries
+  type: book
+  source: gutenberg
+  ref: '10657'
+  translator: W. A. McDevitte & W. S. Bohn
+  year: 1869
+  max_words: 80000

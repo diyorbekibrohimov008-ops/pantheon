@@ -1,0 +1,13 @@
+id: steve-jobs
+name: Steve Jobs
+author_dates:
+- 1955
+- 2011
+aliases_in_catalog:
+- Steve Jobs
+- Jobs
+works:
+- title: Private Texts
+  type: speech
+  source: private
+  ref: steve-jobs

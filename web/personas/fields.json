@@ -1,0 +1,13 @@
+[
+  { "id": "technology", "label": "Technology & Innovation" },
+  { "id": "startups", "label": "Startups & Entrepreneurship" },
+  { "id": "money", "label": "Money & Investing" },
+  { "id": "power", "label": "Power" },
+  { "id": "politics", "label": "Politics" },
+  { "id": "psychology", "label": "Psychology & Reading People" },
+  { "id": "philosophy", "label": "Philosophy & Ethics" },
+  { "id": "leadership", "label": "Leadership" },
+  { "id": "strategy", "label": "Strategy" },
+  { "id": "rhetoric", "label": "Rhetoric" },
+  { "id": "literature", "label": "Literature" }
+]

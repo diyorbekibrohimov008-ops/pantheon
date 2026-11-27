@@ -1,0 +1,21 @@
+id: edison
+name: Thomas Edison
+author_dates:
+- 1847
+- 1931
+aliases_in_catalog:
+- Edison
+- Thomas Edison
+- Wizard of Menlo Park
+works:
+- title: The Diary and Sundry Observations of Thomas Alva Edison
+  type: book
+  source: url
+  ref: https://archive.org/download/the-diary-and-sundry-observations-of-thomas-alva-edison/The%20Diary%20and%20Sundry%20Observations%20of%20Thomas%20Alva%20Edison_djvu.txt
+  format: txt
+  year: 1948
+  max_words: 80000
+- title: Private Texts
+  type: book
+  source: private
+  ref: edison

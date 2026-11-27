@@ -1,0 +1,22 @@
+id: marx
+name: Karl Marx
+author_dates:
+- 1818
+- 1883
+aliases_in_catalog:
+- Marx
+- Karl Marx
+works:
+- title: The Eighteenth Brumaire of Louis Bonaparte
+  type: book
+  source: gutenberg
+  ref: '1346'
+  translator: Daniel De Leon
+  year: 1898
+- title: The Communist Manifesto
+  type: essay
+  source: gutenberg
+  ref: '61'
+  translator: Samuel Moore
+  year: 1888
+  note: Co-authored with Friedrich Engels

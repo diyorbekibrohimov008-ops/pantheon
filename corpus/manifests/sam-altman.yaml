@@ -1,0 +1,16 @@
+id: sam-altman
+name: Sam Altman
+author_dates:
+- 1985
+- null
+aliases_in_catalog:
+- Sam Altman
+- Altman
+- sama
+works:
+- title: Sam Altman Blog Essays
+  type: essay
+  source: index
+  ref: https://blog.samaltman.com/
+  link_pattern: ^/[a-z0-9-]+$
+  max_words: 80000

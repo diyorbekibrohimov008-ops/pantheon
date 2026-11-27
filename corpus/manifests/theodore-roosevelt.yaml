@@ -1,0 +1,22 @@
+id: theodore-roosevelt
+name: Theodore Roosevelt
+author_dates:
+- 1858
+- 1919
+aliases_in_catalog:
+- Theodore Roosevelt
+- Teddy Roosevelt
+- TR
+works:
+- title: 'Theodore Roosevelt: An Autobiography'
+  type: book
+  source: gutenberg
+  ref: '3335'
+  year: 1913
+  max_words: 120000
+- title: The Strenuous Life
+  type: essay
+  source: gutenberg
+  ref: '58821'
+  year: 1900
+  max_words: 50000

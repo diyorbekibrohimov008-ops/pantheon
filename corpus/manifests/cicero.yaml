@@ -1,0 +1,31 @@
+id: cicero
+name: Marcus Tullius Cicero
+author_dates:
+- -106
+- -43
+aliases_in_catalog:
+- Cicero
+- Marcus Tullius Cicero
+- Marcus Tullius
+- Tully
+works:
+- title: Letters of Marcus Tullius Cicero
+  type: letters
+  source: gutenberg
+  ref: '2812'
+  translator: Evelyn S. Shuckburgh
+  year: 1909
+  max_words: 80000
+- title: The Letters of Cicero, Volume 1
+  type: letters
+  source: gutenberg
+  ref: '21200'
+  translator: Evelyn S. Shuckburgh
+  year: 1908
+  max_words: 80000
+- title: Treatises on Friendship and Old Age
+  type: essay
+  source: gutenberg
+  ref: '2808'
+  translator: Evelyn S. Shuckburgh
+  year: 1909

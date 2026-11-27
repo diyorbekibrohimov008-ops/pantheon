@@ -1,0 +1,13 @@
+id: lee-kuan-yew
+name: Lee Kuan Yew
+author_dates:
+- 1923
+- 2015
+aliases_in_catalog:
+- Lee Kuan Yew
+- LKY
+works:
+- title: Private Texts
+  type: book
+  source: private
+  ref: lee-kuan-yew

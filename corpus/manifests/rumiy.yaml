@@ -1,0 +1,28 @@
+id: rumiy
+name: Jaloliddin Rumiy
+author_dates: [1207, 1273]
+aliases_in_catalog:
+  - "Jalal al-Din Rumi, Maulana"
+  - "Rumi"
+  - "Jalal al-Din Rumi"
+works:
+  - title: "The Mesnevi (Masnavi-i Ma'navi)"
+    original_title: "مثنوی معنوی"
+    type: poem
+    source: gutenberg
+    ref: "61724"
+    translator: "James W. Redhouse"
+    year: 1881
+  - title: "The Persian Mystics: Jalalu'd-Din Rumi"
+    type: poem
+    source: gutenberg
+    ref: "45159"
+    translator: "F. Hadland Davis"
+    year: 1907
+  - title: "Discourses of Rumi (Fihi Ma Fihi)"
+    original_title: "فیه ما فیه"
+    type: book
+    source: archive
+    ref: "sufism_tasawwuf_outlook_Dis"
+    translator: "A. J. Arberry"
+    year: 1961

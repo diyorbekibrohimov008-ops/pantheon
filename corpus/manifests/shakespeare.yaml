@@ -1,0 +1,12 @@
+id: shakespeare
+name: William Shakespeare
+author_dates: [1564, 1616]
+aliases_in_catalog:
+  - "Shakespeare, William"
+works:
+  - title: The Complete Works of William Shakespeare
+    type: play
+    source: gutenberg
+    ref: "100"
+    year: 1623
+    max_words: 500000

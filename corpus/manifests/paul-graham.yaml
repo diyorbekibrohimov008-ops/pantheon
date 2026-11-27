@@ -1,0 +1,11 @@
+id: paul-graham
+name: Paul Graham
+author_dates: [1964, null]
+aliases_in_catalog: []
+works:
+  - title: Essays (paulgraham.com)
+    type: essay
+    source: index
+    ref: https://www.paulgraham.com/articles.html
+    link_pattern: '^[a-z0-9]+\.html$'
+    max_words: 150000

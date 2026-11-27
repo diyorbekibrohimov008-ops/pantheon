@@ -1,0 +1,20 @@
+id: seneca
+name: Lucius Annaeus Seneca
+author_dates: [-4, 65]
+aliases_in_catalog:
+  - "Seneca, Lucius Annaeus"
+  - "Seneca"
+works:
+  - title: On Benefits
+    type: essay
+    source: gutenberg
+    ref: "3794"
+    translator: Aubrey Stewart
+    year: 1887
+  - title: Moral Letters to Lucilius
+    type: letters
+    source: wikisource
+    ref: Moral_letters_to_Lucilius
+    translator: Richard M. Gummere
+    year: 1917
+    max_words: 80000

@@ -1,0 +1,13 @@
+id: soros
+name: George Soros
+author_dates:
+- 1930
+- null
+aliases_in_catalog:
+- Soros
+- George Soros
+works:
+- title: Private Texts
+  type: book
+  source: private
+  ref: soros

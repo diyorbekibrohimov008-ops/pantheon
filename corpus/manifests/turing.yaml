@@ -1,0 +1,13 @@
+id: turing
+name: Alan Turing
+author_dates:
+- 1912
+- 1954
+aliases_in_catalog:
+- Turing
+- Alan Turing
+works:
+- title: Private Texts
+  type: paper
+  source: private
+  ref: turing

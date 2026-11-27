@@ -1,0 +1,11 @@
+id: buffett
+name: Warren Buffett
+author_dates: [1930, null]
+aliases_in_catalog: []
+works:
+  - title: Berkshire Hathaway Shareholder Letters
+    type: letters
+    source: index
+    ref: https://www.berkshirehathaway.com/letters/letters.html
+    link_pattern: '(?:19|20)\d\d(?:ltr)?\.(?:html|pdf)$'
+    max_words: 150000

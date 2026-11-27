@@ -1,0 +1,46 @@
+id: nietzsche
+name: Friedrich Nietzsche
+author_dates:
+- 1844
+- 1900
+aliases_in_catalog:
+- Nietzsche
+- Friedrich Nietzsche
+works:
+- title: Beyond Good and Evil
+  type: book
+  source: gutenberg
+  ref: '4363'
+  translator: Helen Zimmern
+  year: 1907
+- title: The Genealogy of Morals
+  type: book
+  source: gutenberg
+  ref: '52319'
+  translator: Horace B. Samuel
+  year: 1913
+- title: Thus Spake Zarathustra
+  type: book
+  source: gutenberg
+  ref: '1998'
+  translator: Thomas Common
+  year: 1909
+  max_words: 90000
+- title: The Joyful Wisdom (The Gay Science)
+  type: book
+  source: gutenberg
+  ref: '52881'
+  translator: Thomas Common
+  year: 1910
+- title: The Twilight of the Idols & The Antichrist
+  type: book
+  source: gutenberg
+  ref: '52263'
+  translator: Anthony M. Ludovici
+  year: 1911
+- title: Ecce Homo
+  type: book
+  source: gutenberg
+  ref: '52190'
+  translator: Anthony M. Ludovici
+  year: 1911

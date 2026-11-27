@@ -1,0 +1,33 @@
+id: rousseau
+name: Jean-Jacques Rousseau
+author_dates:
+- 1712
+- 1778
+aliases_in_catalog:
+- Rousseau
+- Jean-Jacques Rousseau
+works:
+- title: The Social Contract & Discourses
+  type: book
+  source: gutenberg
+  ref: '46333'
+  translator: G. D. H. Cole
+  year: 1913
+  max_words: 90000
+- title: Emile
+  type: book
+  source: gutenberg
+  ref: '5427'
+  translator: Barbara Foxley
+  year: 1911
+  max_words: 80000
+- title: The Confessions of Jean-Jacques Rousseau (Vol. 1)
+  type: book
+  source: gutenberg
+  ref: '3901'
+  max_words: 100000
+- title: The Confessions of Jean-Jacques Rousseau (Vol. 2)
+  type: book
+  source: gutenberg
+  ref: '3902'
+  max_words: 100000

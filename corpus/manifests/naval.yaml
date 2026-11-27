@@ -1,0 +1,15 @@
+id: naval
+name: Naval Ravikant
+author_dates:
+- 1974
+- null
+aliases_in_catalog:
+- Naval
+- Naval Ravikant
+works:
+- title: Naval Essays & Transcripts (nav.al)
+  type: essay
+  source: index
+  ref: https://nav.al/archive
+  link_pattern: ^/[a-z0-9-]+$
+  max_words: 80000

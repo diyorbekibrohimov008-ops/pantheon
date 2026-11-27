@@ -1,0 +1,15 @@
+id: al-xorazmiy
+name: Muhammad al-Xorazmiy
+author_dates: [780, 850]
+aliases_in_catalog:
+  - "Al-Khwarizmi"
+  - "Mohammed ben Musa"
+  - "Khwarizmi"
+works:
+  - title: "The Algebra of Mohammed ben Musa (Al-Jabr)"
+    original_title: "الكتاب المختصر في حساب الجبر والمقابلة"
+    type: book
+    source: archive
+    ref: "algebraofmohamme00khuwuoft"
+    translator: "Frederic Rosen"
+    year: 1831

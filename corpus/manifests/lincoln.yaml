@@ -1,0 +1,26 @@
+id: lincoln
+name: Abraham Lincoln
+author_dates: [1809, 1865]
+aliases_in_catalog:
+  - "Lincoln, Abraham"
+works:
+  - title: The Writings of Abraham Lincoln, Vol. 1
+    type: letters
+    source: gutenberg
+    ref: "2653"
+  - title: The Writings of Abraham Lincoln, Vol. 2
+    type: letters
+    source: gutenberg
+    ref: "2654"
+  - title: The Writings of Abraham Lincoln, Vol. 5
+    type: speech
+    source: gutenberg
+    ref: "2657"
+  - title: The Writings of Abraham Lincoln, Vol. 6
+    type: speech
+    source: gutenberg
+    ref: "2658"
+  - title: The Writings of Abraham Lincoln, Vol. 7
+    type: letters
+    source: gutenberg
+    ref: "2659"

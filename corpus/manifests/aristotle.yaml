@@ -1,0 +1,29 @@
+id: aristotle
+name: Aristotle
+author_dates:
+- -384
+- -322
+aliases_in_catalog:
+- Aristotle
+- The Stagirite
+works:
+- title: 'Politics: A Treatise on Government'
+  type: book
+  source: gutenberg
+  ref: '6762'
+  translator: William Ellis
+  year: 1912
+  max_words: 90000
+- title: The Nicomachean Ethics
+  type: book
+  source: gutenberg
+  ref: '8438'
+  translator: D. P. Chase
+  year: 1911
+  max_words: 90000
+- title: The Poetics of Aristotle
+  type: book
+  source: gutenberg
+  ref: '1974'
+  translator: S. H. Butcher
+  year: 1895

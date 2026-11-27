@@ -1,0 +1,21 @@
+id: clason
+name: George S. Clason
+author_dates:
+- 1874
+- 1957
+aliases_in_catalog:
+- Clason
+- George S. Clason
+- George Clason
+works:
+- title: The Richest Man in Babylon (1926 Pamphlets)
+  type: book
+  source: url
+  ref: https://archive.org/download/clason-richest-man-in-babylon/Clason-RichestManInBabylon_djvu.txt
+  format: txt
+  year: 1926
+  max_words: 50000
+- title: Private Texts
+  type: book
+  source: private
+  ref: clason

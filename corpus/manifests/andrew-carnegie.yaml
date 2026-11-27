@@ -1,0 +1,15 @@
+id: andrew-carnegie
+name: Andrew Carnegie
+author_dates:
+- 1835
+- 1919
+aliases_in_catalog:
+- Carnegie
+- Andrew Carnegie
+works:
+- title: Autobiography of Andrew Carnegie
+  type: book
+  source: gutenberg
+  ref: '17976'
+  year: 1920
+  max_words: 80000

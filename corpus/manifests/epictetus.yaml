@@ -1,0 +1,22 @@
+id: epictetus
+name: Epictetus
+author_dates:
+- 50
+- 135
+aliases_in_catalog:
+- Epictetus
+works:
+- title: A Selection from the Discourses of Epictetus with the Encheiridion
+  type: dialogue
+  source: gutenberg
+  ref: '10661'
+  translator: George Long
+  year: 1877
+  note: Recorded by his student Arrian
+- title: The Golden Sayings of Epictetus
+  type: dialogue
+  source: gutenberg
+  ref: '871'
+  translator: Hastings Crossley
+  year: 1903
+  note: Recorded by his student Arrian

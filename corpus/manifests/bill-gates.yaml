@@ -1,0 +1,13 @@
+id: bill-gates
+name: Bill Gates
+author_dates:
+- 1955
+- null
+aliases_in_catalog:
+- Bill Gates
+- Gates
+works:
+- title: Private Texts
+  type: essay
+  source: private
+  ref: bill-gates

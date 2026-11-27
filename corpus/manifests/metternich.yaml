@@ -1,0 +1,20 @@
+id: metternich
+name: Klemens von Metternich
+author_dates:
+- 1773
+- 1859
+aliases_in_catalog:
+- Metternich
+- Prince Metternich
+works:
+- title: Memoirs of Prince Metternich, Vol. 1
+  type: book
+  source: archive
+  ref: memoirsofprincem01mettuoft
+  translator: Mrs. Alexander Napier
+  year: 1880
+  max_words: 150000
+- title: Private Texts
+  type: book
+  source: private
+  ref: metternich

@@ -1,0 +1,14 @@
+id: imom-buxoriy
+name: Imom al-Buxoriy
+author_dates: [810, 870]
+aliases_in_catalog:
+  - "Imam al-Bukhari"
+  - "Imam Bukhari"
+  - "Al-Bukhari"
+works:
+  - title: "Al-Adab al-Mufrad (Book of Manners and Character)"
+    original_title: "الأدب المفرد"
+    type: book
+    source: archive
+    ref: "AlAdabAlMufrad_201712"
+    lang: en

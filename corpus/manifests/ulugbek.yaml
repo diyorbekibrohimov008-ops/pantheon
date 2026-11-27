@@ -1,0 +1,21 @@
+id: ulugbek
+name: Mirzo Ulug'bek
+author_dates: [1394, 1449]
+aliases_in_catalog:
+  - "Ulugh Beg"
+  - "Ulugh-Beg"
+  - "Ulugbek"
+works:
+  - title: "Ulugh Beg's Catalogue of Stars (Zij-i Sultani Prolegomena)"
+    original_title: "زیج سلطانی"
+    type: book
+    source: archive
+    ref: "cu31924012303800"
+    translator: "Edward Ball Knobel"
+    year: 1917
+  - title: "Ulugh-Beg and His Time (Historical Sources & Studies)"
+    type: book
+    source: archive
+    ref: "dli.pahar.3115"
+    translator: "V. & T. Minorsky (from V. V. Barthold)"
+    year: 1958

@@ -1,0 +1,15 @@
+id: hobbes
+name: Thomas Hobbes
+author_dates:
+- 1588
+- 1679
+aliases_in_catalog:
+- Hobbes
+- Thomas Hobbes
+works:
+- title: Leviathan
+  type: book
+  source: gutenberg
+  ref: '3207'
+  year: 1651
+  max_words: 180000

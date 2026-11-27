@@ -1,0 +1,15 @@
+id: bobur
+name: Zahiriddin Muhammad Bobur
+author_dates: [1483, 1530]
+aliases_in_catalog:
+  - "Babur, Emperor of Hindustan"
+  - "Babur"
+  - "Baber"
+works:
+  - title: "The Babur-nama in English (Memoirs of Babur)"
+    original_title: "بابرنامه"
+    type: book
+    source: gutenberg
+    ref: "44608"
+    translator: "Annette Susannah Beveridge"
+    year: 1922

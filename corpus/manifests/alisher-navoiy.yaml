@@ -1,0 +1,30 @@
+id: alisher-navoiy
+name: Alisher Navoiy
+author_dates: [1441, 1501]
+aliases_in_catalog:
+  - "Navoi, Alisher"
+  - "Navoiy, Alisher"
+  - "Алишер Навои"
+works:
+  - title: "Poems and Epics (Khamsa Selections)"
+    original_title: "Поэмы (Хамса)"
+    type: poem
+    source: archive
+    ref: "bvl-tom-26"
+    lang: ru
+    max_words: 18000
+    translator: "TranslateGemma 4B (from Russian Academy edition)"
+  - title: "Hikmatlar (Pearls of Wisdom)"
+    original_title: "Ҳикматлар"
+    type: book
+    source: archive
+    ref: "hikmatlar-alisher-navoiy"
+    lang: uz
+    max_words: 15000
+    translator: "Gemma 4 E4B (from Uzbek edition)"
+  - title: "Selected Ghazels of Navoiy"
+    type: poem
+    source: archive
+    ref: "SelectedGazelsOfNavoiy"
+    lang: en
+    year: 2015

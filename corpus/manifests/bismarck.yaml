@@ -1,0 +1,22 @@
+id: bismarck
+name: Otto von Bismarck
+author_dates:
+- 1815
+- 1898
+aliases_in_catalog:
+- Bismarck
+- Otto von Bismarck
+- Iron Chancellor
+works:
+- title: Bismarck, the Man and the Statesman (Reflections and Reminiscences, Vol.
+    1)
+  type: book
+  source: archive
+  ref: bismarckmanstate01bism
+  translator: A. J. Butler
+  year: 1898
+  max_words: 150000
+- title: Private Texts
+  type: book
+  source: private
+  ref: bismarck

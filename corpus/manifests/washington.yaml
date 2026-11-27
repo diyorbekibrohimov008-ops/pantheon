@@ -1,0 +1,21 @@
+id: washington
+name: George Washington
+author_dates:
+- 1732
+- 1799
+aliases_in_catalog:
+- Washington
+- George Washington
+- General Washington
+works:
+- title: State of the Union Addresses
+  type: speech
+  source: gutenberg
+  ref: '5010'
+  year: 1796
+- title: Presidential Speeches & Farewell Address (Miller Center)
+  type: speech
+  source: millercenter
+  ref: miller
+  president: George Washington
+  max_words: 80000

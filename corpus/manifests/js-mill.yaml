@@ -1,0 +1,27 @@
+id: js-mill
+name: John Stuart Mill
+author_dates:
+- 1806
+- 1873
+aliases_in_catalog:
+- Mill
+- John Stuart Mill
+- J. S. Mill
+- JS Mill
+works:
+- title: On Liberty
+  type: book
+  source: gutenberg
+  ref: '34901'
+  year: 1859
+- title: Utilitarianism
+  type: book
+  source: gutenberg
+  ref: '11224'
+  year: 1863
+- title: Considerations on Representative Government
+  type: book
+  source: gutenberg
+  ref: '5669'
+  year: 1861
+  max_words: 80000

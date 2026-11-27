@@ -1,0 +1,27 @@
+id: montesquieu
+name: Baron de Montesquieu
+author_dates:
+- 1689
+- 1755
+aliases_in_catalog:
+- Montesquieu
+- Charles de Montesquieu
+works:
+- title: The Spirit of the Laws
+  type: book
+  source: archive
+  ref: spiritoflaws01mont
+  translator: Thomas Nugent
+  year: 1750
+  max_words: 150000
+- title: Persian Letters
+  original_title: Lettres persanes
+  type: letters
+  source: wikisource
+  ref: Persian Letters
+  lang: en
+  max_words: 120000
+- title: Private Texts
+  type: book
+  source: private
+  ref: montesquieu

@@ -1,0 +1,15 @@
+id: adam-smith
+name: Adam Smith
+author_dates:
+- 1723
+- 1790
+aliases_in_catalog:
+- Adam Smith
+- Smith
+works:
+- title: An Inquiry into the Nature and Causes of the Wealth of Nations
+  type: book
+  source: gutenberg
+  ref: '3300'
+  year: 1776
+  max_words: 80000

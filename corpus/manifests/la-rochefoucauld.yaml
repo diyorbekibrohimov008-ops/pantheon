@@ -1,0 +1,16 @@
+id: la-rochefoucauld
+name: François de La Rochefoucauld
+author_dates:
+- 1613
+- 1680
+aliases_in_catalog:
+- La Rochefoucauld
+- Rochefoucauld
+- François de La Rochefoucauld
+works:
+- title: Reflections; or Sentences and Moral Maxims
+  type: book
+  source: gutenberg
+  ref: '9105'
+  translator: J. W. Willis Bund & J. Hain Friswell
+  year: 1871

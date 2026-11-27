@@ -1,0 +1,22 @@
+id: al-beruniy
+name: Abu Rayhon Beruniy
+author_dates: [973, 1048]
+aliases_in_catalog:
+  - "Al-Biruni"
+  - "Alberuni"
+  - "Biruni"
+works:
+  - title: "Alberuni's India (Kitab al-Hind, Vol. 1)"
+    original_title: "تحقيق ما للهند"
+    type: book
+    source: archive
+    ref: "in.ernet.dli.2015.30168"
+    translator: "Edward C. Sachau"
+    year: 1888
+  - title: "The Chronology of Ancient Nations (Al-Athar al-Baqiya)"
+    original_title: "الآثار الباقية عن القرون الخالية"
+    type: book
+    source: archive
+    ref: "chronologyofanci00biru"
+    translator: "Edward C. Sachau"
+    year: 1879

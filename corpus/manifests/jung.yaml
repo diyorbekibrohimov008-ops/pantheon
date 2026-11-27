@@ -1,0 +1,16 @@
+id: jung
+name: Carl Gustav Jung
+author_dates:
+- 1875
+- 1961
+aliases_in_catalog:
+- Jung
+- Carl Jung
+- C. G. Jung
+works:
+- title: Collected Papers on Analytical Psychology
+  type: book
+  source: gutenberg
+  ref: '48225'
+  year: 1916
+  max_words: 80000

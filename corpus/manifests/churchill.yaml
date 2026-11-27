@@ -1,0 +1,28 @@
+id: churchill
+name: Winston Churchill
+author_dates:
+- 1874
+- 1965
+aliases_in_catalog:
+- Churchill
+- Winston Churchill
+- Winston S. Churchill
+works:
+- title: The River War
+  type: book
+  source: gutenberg
+  ref: '4943'
+  year: 1899
+  max_words: 100000
+- title: The Story of the Malakand Field Force
+  type: book
+  source: gutenberg
+  ref: '9404'
+  year: 1898
+  max_words: 60000
+- title: London to Ladysmith via Pretoria
+  type: book
+  source: gutenberg
+  ref: '14426'
+  year: 1900
+  max_words: 60000

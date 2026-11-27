@@ -1,0 +1,21 @@
+id: kautilya
+name: Kautilya (Chanakya)
+author_dates:
+- -375
+- -283
+aliases_in_catalog:
+- Kautilya
+- Chanakya
+- Vishnugupta
+works:
+- title: Arthashastra
+  type: book
+  source: archive
+  ref: in.ernet.dli.2015.529021
+  translator: R. Shamasastry
+  year: 1915
+  max_words: 180000
+- title: Private Texts
+  type: book
+  source: private
+  ref: kautilya

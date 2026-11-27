@@ -1,0 +1,13 @@
+id: frankl
+name: Viktor Frankl
+author_dates:
+- 1905
+- 1997
+aliases_in_catalog:
+- Frankl
+- Viktor Frankl
+works:
+- title: Private Texts
+  type: book
+  source: private
+  ref: frankl

@@ -1,0 +1,20 @@
+id: locke
+name: John Locke
+author_dates:
+- 1632
+- 1704
+aliases_in_catalog:
+- Locke
+- John Locke
+works:
+- title: Second Treatise of Government
+  type: book
+  source: gutenberg
+  ref: '7370'
+  year: 1690
+- title: An Essay Concerning Humane Understanding, Volume 1
+  type: book
+  source: gutenberg
+  ref: '10615'
+  year: 1690
+  max_words: 110000

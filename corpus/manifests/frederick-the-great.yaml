@@ -1,0 +1,21 @@
+id: frederick-the-great
+name: Frederick the Great
+author_dates:
+- 1712
+- 1786
+aliases_in_catalog:
+- Frederick the Great
+- Frederick II
+- Old Fritz
+works:
+- title: Posthumous Works of Frederic II, King of Prussia
+  type: book
+  source: archive
+  ref: posthumousworkso01fred
+  translator: Thomas Holcroft
+  year: 1789
+  max_words: 150000
+- title: Private Texts
+  type: book
+  source: private
+  ref: frederick-the-great

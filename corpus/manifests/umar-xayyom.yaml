@@ -1,0 +1,23 @@
+id: umar-xayyom
+name: Umar Xayyom
+author_dates: [1048, 1122]
+aliases_in_catalog:
+  - "Omar Khayyam"
+  - "Khayyam, Omar"
+works:
+  - title: "The Rubaiyat of Omar Khayyam"
+    original_title: "رباعیات خیام"
+    type: poem
+    source: gutenberg
+    ref: "246"
+    translator: "Edward FitzGerald"
+    year: 1859
+  - title: "Rubaiyat of Khayyam (Foroughi & Ghani Persian Edition)"
+    original_title: "رباعیات خیام (تصحیح فروغی و غنی)"
+    type: poem
+    source: wikisource
+    ref: "رباعیات خیام (تصحیح فروغی و غنی)"
+    lang: fa
+    wikisource_lang: fa
+    max_words: 15000
+    translator: "TranslateGemma 4B (from Persian)"

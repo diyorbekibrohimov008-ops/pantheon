@@ -1,0 +1,14 @@
+id: nizomulmulk
+name: Nizomulmulk
+author_dates: [1018, 1092]
+aliases_in_catalog:
+  - "Nizam al-Mulk"
+  - "Nizamulmulk"
+works:
+  - title: "The Book of Government or Rules for Kings (Siyasatnama)"
+    original_title: "سیاست‌نامه"
+    type: book
+    source: archive
+    ref: "the-book-of-government-or-rules-for-kings-the-siyar-al-muluk-or-siyasat-nama"
+    translator: "Hubert Darke"
+    year: 1960

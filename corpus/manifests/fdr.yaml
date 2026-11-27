@@ -1,0 +1,16 @@
+id: fdr
+name: Franklin D. Roosevelt
+author_dates:
+- 1882
+- 1945
+aliases_in_catalog:
+- FDR
+- Franklin Roosevelt
+- Franklin D. Roosevelt
+works:
+- title: Presidential Speeches & Fireside Chats
+  type: speech
+  source: millercenter
+  ref: miller
+  president: Franklin D. Roosevelt
+  max_words: 120000

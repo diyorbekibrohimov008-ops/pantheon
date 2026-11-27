@@ -1,0 +1,16 @@
+id: reagan
+name: Ronald Reagan
+author_dates:
+- 1911
+- 2004
+aliases_in_catalog:
+- Reagan
+- Ronald Reagan
+- President Reagan
+works:
+- title: Presidential Speeches
+  type: speech
+  source: millercenter
+  ref: miller
+  president: Ronald Reagan
+  max_words: 120000

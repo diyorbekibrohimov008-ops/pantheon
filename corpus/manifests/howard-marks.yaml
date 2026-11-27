@@ -1,0 +1,15 @@
+id: howard-marks
+name: Howard Marks
+author_dates:
+- 1946
+- null
+aliases_in_catalog:
+- Howard Marks
+- Marks
+works:
+- title: Oaktree Capital Memos (Complete Collection)
+  type: essay
+  source: url
+  ref: https://www.oaktreecapital.com/docs/default-source/memos/the-complete-collection.pdf
+  format: pdf
+  max_words: 80000

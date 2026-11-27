@@ -1,0 +1,21 @@
+id: babbage
+name: Charles Babbage
+author_dates:
+- 1791
+- 1871
+aliases_in_catalog:
+- Babbage
+- Charles Babbage
+works:
+- title: On the Economy of Machinery and Manufactures
+  type: book
+  source: gutenberg
+  ref: '4238'
+  year: 1832
+  max_words: 60000
+- title: Passages from the Life of a Philosopher
+  type: book
+  source: gutenberg
+  ref: '57532'
+  year: 1864
+  max_words: 40000

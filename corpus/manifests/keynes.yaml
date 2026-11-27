@@ -1,0 +1,21 @@
+id: keynes
+name: John Maynard Keynes
+author_dates:
+- 1883
+- 1946
+aliases_in_catalog:
+- Keynes
+- John Maynard Keynes
+- Maynard Keynes
+works:
+- title: The Economic Consequences of the Peace
+  type: book
+  source: gutenberg
+  ref: '15776'
+  year: 1919
+- title: A Treatise on Probability
+  type: book
+  source: gutenberg
+  ref: '32625'
+  year: 1921
+  max_words: 40000

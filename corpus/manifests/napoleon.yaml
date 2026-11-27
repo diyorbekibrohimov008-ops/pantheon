@@ -1,0 +1,32 @@
+id: napoleon
+name: Napoleon Bonaparte
+author_dates:
+- 1769
+- 1821
+aliases_in_catalog:
+- Napoleon
+- Napoleon Bonaparte
+- Bonaparte
+works:
+- title: Napoleon's Letters to Josephine, 1796-1812
+  type: letters
+  source: gutenberg
+  ref: '37499'
+  year: 1901
+- title: 'The Officer''s Manual: Napoleon''s Maxims of War'
+  type: book
+  source: gutenberg
+  ref: '50750'
+  year: 1861
+- title: Letters of Napoleon (Selected & Translated)
+  type: letters
+  source: archive
+  ref: LettersOfNapoleon
+  translator: J. M. Thompson
+  year: 1934
+  max_words: 100000
+- title: Memorial de Sainte-Helene (Conversations of Napoleon)
+  type: book
+  source: archive
+  ref: memorialdesainte00lasc
+  max_words: 120000

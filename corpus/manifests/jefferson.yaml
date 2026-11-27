@@ -1,0 +1,25 @@
+id: jefferson
+name: Thomas Jefferson
+author_dates:
+- 1743
+- 1826
+aliases_in_catalog:
+- Jefferson
+- Thomas Jefferson
+works:
+- title: Declaration of Independence
+  type: essay
+  source: gutenberg
+  ref: '1'
+  year: 1776
+- title: State of the Union Addresses
+  type: speech
+  source: gutenberg
+  ref: '5012'
+  year: 1808
+- title: Jefferson Speeches (Miller Center)
+  type: speech
+  source: millercenter
+  ref: miller
+  president: Thomas Jefferson
+  max_words: 80000

@@ -1,0 +1,13 @@
+id: kahneman
+name: Daniel Kahneman
+author_dates:
+- 1934
+- 2024
+aliases_in_catalog:
+- Kahneman
+- Daniel Kahneman
+works:
+- title: Private Texts
+  type: book
+  source: private
+  ref: kahneman

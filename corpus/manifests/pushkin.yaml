@@ -1,0 +1,42 @@
+id: pushkin
+name: Alexander Pushkin
+author_dates:
+- 1799
+- 1837
+aliases_in_catalog:
+- Pushkin
+- Alexander Pushkin
+- Aleksandr Pushkin
+works:
+- title: 'Boris Godunov: A Drama in Verse'
+  type: play
+  source: gutenberg
+  ref: '5089'
+  translator: Alfred Hayes
+  year: 1918
+- title: Marie (The Captain's Daughter)
+  type: book
+  source: gutenberg
+  ref: '4344'
+  year: 1877
+- title: Eugene Onegin
+  type: poem
+  source: gutenberg
+  ref: '23997'
+  translator: Henry Spalding
+  year: 1881
+- title: The Queen of Spades and Other Stories
+  type: book
+  source: gutenberg
+  ref: '55024'
+  translator: H. Sutherland Edwards
+  year: 1892
+- title: The Tales of Belkin
+  original_title: Повести покойного Ивана Петровича Белкина
+  type: book
+  source: wikisource
+  ref: Повести покойного Ивана Петровича Белкина (Пушкин)
+  lang: ru
+  wikisource_lang: ru
+  max_words: 20000
+  translator: TranslateGemma 4B (from Russian)

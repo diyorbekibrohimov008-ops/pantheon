@@ -1,0 +1,30 @@
+id: gracian
+name: Baltasar Gracián
+author_dates:
+- 1601
+- 1658
+aliases_in_catalog:
+- Gracián
+- Gracian
+- Baltasar Gracian
+works:
+- title: The Art of Worldly Wisdom
+  type: book
+  source: archive
+  ref: artofworldlywisd00gracuoft
+  translator: Joseph Jacobs
+  year: 1892
+  max_words: 80000
+- title: The Politician (El Político Don Fernando el Católico)
+  original_title: El político
+  type: book
+  source: wikisource
+  ref: El político (Gracián)
+  lang: es
+  wikisource_lang: es
+  max_words: 18000
+  translator: TranslateGemma 4B (from Spanish)
+- title: Private Texts
+  type: book
+  source: private
+  ref: gracian

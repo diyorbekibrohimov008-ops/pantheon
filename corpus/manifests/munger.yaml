@@ -1,0 +1,14 @@
+id: munger
+name: Charlie Munger
+author_dates:
+- 1924
+- 2023
+aliases_in_catalog:
+- Munger
+- Charlie Munger
+- Charles Munger
+works:
+- title: Private Texts
+  type: speech
+  source: private
+  ref: munger

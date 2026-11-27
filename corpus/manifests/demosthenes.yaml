@@ -1,0 +1,22 @@
+id: demosthenes
+name: Demosthenes
+author_dates:
+- -384
+- -322
+aliases_in_catalog:
+- Demosthenes
+works:
+- title: The Olynthiacs and Philippics of Demosthenes
+  type: speech
+  source: gutenberg
+  ref: '6878'
+  translator: Charles Rann Kennedy
+  year: 1852
+  max_words: 50000
+- title: The Public Orations of Demosthenes, Vol. 1
+  type: speech
+  source: gutenberg
+  ref: '9060'
+  translator: Arthur Wallace Pickard-Cambridge
+  year: 1912
+  max_words: 40000

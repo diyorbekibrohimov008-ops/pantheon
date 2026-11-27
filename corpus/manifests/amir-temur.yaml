@@ -1,0 +1,15 @@
+id: amir-temur
+name: Amir Temur
+author_dates: [1336, 1405]
+aliases_in_catalog:
+  - "Timur"
+  - "Timour"
+  - "Tamerlane"
+works:
+  - title: "Institutes Political and Military of Timour (Temur Tuzuklari)"
+    original_title: "تزوکات تیموری"
+    type: book
+    source: archive
+    ref: "dli.venugopal.471"
+    translator: "Major William Davy & Joseph White"
+    year: 1783

@@ -1,0 +1,22 @@
+id: madison
+name: James Madison
+author_dates:
+- 1751
+- 1836
+aliases_in_catalog:
+- Madison
+- James Madison
+- Publius
+works:
+- title: The Federalist Papers
+  type: essay
+  source: gutenberg
+  ref: '1404'
+  year: 1788
+  max_words: 100000
+  note: Co-authored with Alexander Hamilton and John Jay
+- title: State of the Union Addresses
+  type: speech
+  source: gutenberg
+  ref: '5013'
+  year: 1816

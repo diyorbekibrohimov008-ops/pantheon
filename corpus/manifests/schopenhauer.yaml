@@ -1,0 +1,34 @@
+id: schopenhauer
+name: Arthur Schopenhauer
+author_dates:
+- 1788
+- 1860
+aliases_in_catalog:
+- Schopenhauer
+- Arthur Schopenhauer
+works:
+- title: The Art of Controversy
+  type: essay
+  source: gutenberg
+  ref: '10731'
+  translator: T. Bailey Saunders
+  year: 1896
+- title: Counsels and Maxims
+  type: book
+  source: gutenberg
+  ref: '10715'
+  translator: T. Bailey Saunders
+  year: 1890
+- title: The Wisdom of Life
+  type: book
+  source: gutenberg
+  ref: '10741'
+  translator: T. Bailey Saunders
+  year: 1890
+- title: The World as Will and Idea (Vol. 1)
+  type: book
+  source: gutenberg
+  ref: '38427'
+  translator: R. B. Haldane & J. Kemp
+  year: 1883
+  max_words: 150000

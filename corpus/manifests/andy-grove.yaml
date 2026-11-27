@@ -1,0 +1,14 @@
+id: andy-grove
+name: Andy Grove
+author_dates:
+- 1936
+- 2016
+aliases_in_catalog:
+- Andy Grove
+- Andrew Grove
+- Grove
+works:
+- title: Private Texts
+  type: book
+  source: private
+  ref: andy-grove

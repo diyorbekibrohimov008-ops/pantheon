@@ -1,0 +1,21 @@
+id: al-farobiy
+name: Abu Nasr al-Farobiy
+author_dates: [872, 950]
+aliases_in_catalog:
+  - "Al-Farabi"
+  - "Farabi"
+  - "Al-Farobiy"
+works:
+  - title: "On the Perfect State (Al-Madina al-Fadila)"
+    original_title: "مبادئ آراء أهل المدينة الفاضلة"
+    type: book
+    source: archive
+    ref: "al-farabi-on-the-perfect-state-walzer"
+    translator: "Richard Walzer"
+    year: 1985
+  - title: "The Political Regime (Kitab al-Siyasa al-Madaniyya)"
+    original_title: "السياسة المدنية"
+    type: book
+    source: archive
+    ref: "al-farabi-the-political-regime"
+    translator: "Fauzi M. Najjar"

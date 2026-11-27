@@ -1,0 +1,15 @@
+id: darwin
+name: Charles Darwin
+author_dates:
+- 1809
+- 1882
+aliases_in_catalog:
+- Darwin
+- Charles Darwin
+works:
+- title: The Expression of the Emotions in Man and Animals
+  type: book
+  source: gutenberg
+  ref: '1227'
+  year: 1872
+  max_words: 80000

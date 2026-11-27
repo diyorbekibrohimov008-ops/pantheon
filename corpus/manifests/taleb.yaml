@@ -1,0 +1,14 @@
+id: taleb
+name: Nassim Nicholas Taleb
+author_dates:
+- 1960
+- null
+aliases_in_catalog:
+- Taleb
+- Nassim Taleb
+- Nassim Nicholas Taleb
+works:
+- title: Private Texts
+  type: book
+  source: private
+  ref: taleb

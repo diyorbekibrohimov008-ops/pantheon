@@ -1,0 +1,15 @@
+id: veblen
+name: Thorstein Veblen
+author_dates:
+- 1857
+- 1929
+aliases_in_catalog:
+- Veblen
+- Thorstein Veblen
+works:
+- title: The Theory of the Leisure Class
+  type: book
+  source: gutenberg
+  ref: '833'
+  year: 1899
+  max_words: 80000

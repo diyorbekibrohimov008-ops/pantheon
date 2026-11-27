@@ -1,0 +1,14 @@
+id: yusuf-xos-hojib
+name: Yusuf Xos Hojib
+author_dates: [1018, 1077]
+aliases_in_catalog:
+  - "Yusuf Khass Hajib"
+  - "Yusuf Balasaguni"
+works:
+  - title: "Wisdom of Royal Glory (Kutadgu Bilig)"
+    original_title: "Qutadg'u Bilig"
+    type: book
+    source: archive
+    ref: "wisdom-of-royal-glory-kutadgu-bilig-a-turko-islamic-mirror-for-princes"
+    translator: "Robert Dankoff"
+    year: 1983

@@ -1,0 +1,15 @@
+id: dale-carnegie
+name: Dale Carnegie
+author_dates:
+- 1888
+- 1955
+aliases_in_catalog:
+- Dale Carnegie
+works:
+- title: The Art of Public Speaking
+  type: book
+  source: gutenberg
+  ref: '16317'
+  year: 1915
+  max_words: 80000
+  note: Co-authored with J. Berg Esenwein

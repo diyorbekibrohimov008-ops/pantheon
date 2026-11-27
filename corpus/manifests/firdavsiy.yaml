@@ -1,0 +1,29 @@
+id: firdavsiy
+name: Abulqosim Firdavsiy
+author_dates: [940, 1020]
+aliases_in_catalog:
+  - "Firdausi"
+  - "Ferdowsi"
+  - "Firdawsi"
+works:
+  - title: "The Shahnama of Firdausi, Vol. 1"
+    original_title: "شاهنامه"
+    type: poem
+    source: archive
+    ref: "in.gov.ignca.13302"
+    translator: "Arthur George Warner & Edmond Warner"
+    year: 1905
+  - title: "The Shahnama of Firdausi, Vol. 2"
+    original_title: "شاهنامه"
+    type: poem
+    source: archive
+    ref: "TheShahnamaOfFirdausiVolII"
+    translator: "Arthur George Warner & Edmond Warner"
+    year: 1906
+  - title: "The Shahnama of Firdausi, Vol. 5"
+    original_title: "شاهنامه"
+    type: poem
+    source: archive
+    ref: "TheShahnamaOfFirdausiVolV"
+    translator: "Arthur George Warner & Edmond Warner"
+    year: 1910

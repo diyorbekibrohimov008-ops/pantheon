@@ -1,0 +1,15 @@
+id: hamilton
+name: Alexander Hamilton
+author_dates:
+- 1757
+- 1804
+aliases_in_catalog:
+- Hamilton
+- Alexander Hamilton
+works:
+- title: The Works of Alexander Hamilton, Vol. 1
+  type: essay
+  source: gutenberg
+  ref: '71719'
+  year: 1904
+  max_words: 140000

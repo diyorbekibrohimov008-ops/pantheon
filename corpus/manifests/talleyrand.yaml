@@ -1,0 +1,19 @@
+id: talleyrand
+name: Charles Maurice de Talleyrand
+author_dates:
+- 1754
+- 1838
+aliases_in_catalog:
+- Talleyrand
+- Prince de Talleyrand
+works:
+- title: Memoirs of the Prince de Talleyrand, Vol. 1
+  type: book
+  source: archive
+  ref: memoirsofprinced01tall
+  year: 1891
+  max_words: 150000
+- title: Private Texts
+  type: book
+  source: private
+  ref: talleyrand

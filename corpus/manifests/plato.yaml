@@ -1,0 +1,27 @@
+id: plato
+name: Plato
+author_dates:
+- -428
+- -348
+aliases_in_catalog:
+- Plato
+- Aristocles
+works:
+- title: The Republic
+  type: dialogue
+  source: gutenberg
+  ref: '1497'
+  translator: Benjamin Jowett
+  year: 1871
+  max_words: 120000
+- title: Apology
+  type: dialogue
+  source: gutenberg
+  ref: '1656'
+  translator: Benjamin Jowett
+- title: Gorgias
+  type: dialogue
+  source: gutenberg
+  ref: '1672'
+  translator: Benjamin Jowett
+  max_words: 40000

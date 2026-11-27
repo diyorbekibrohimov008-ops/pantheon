@@ -1,0 +1,19 @@
+id: william-james
+name: William James
+author_dates:
+- 1842
+- 1910
+aliases_in_catalog:
+- William James
+- James
+works:
+- title: Pragmatism
+  type: book
+  source: gutenberg
+  ref: '5116'
+  year: 1907
+- title: Talks to Teachers on Psychology
+  type: book
+  source: gutenberg
+  ref: '16287'
+  year: 1899

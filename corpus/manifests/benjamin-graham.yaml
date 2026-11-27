@@ -1,0 +1,13 @@
+id: benjamin-graham
+name: Benjamin Graham
+author_dates:
+- 1894
+- 1976
+aliases_in_catalog:
+- Benjamin Graham
+- Ben Graham
+works:
+- title: Private Texts
+  type: book
+  source: private
+  ref: benjamin-graham

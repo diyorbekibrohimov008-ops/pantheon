@@ -1,0 +1,26 @@
+id: francis-bacon
+name: Francis Bacon
+author_dates:
+- 1561
+- 1626
+aliases_in_catalog:
+- Bacon
+- Francis Bacon
+- Lord Verulam
+works:
+- title: The Essays or Counsels, Civil and Moral
+  type: essay
+  source: gutenberg
+  ref: '575'
+  year: 1625
+- title: Novum Organum
+  type: book
+  source: gutenberg
+  ref: '45988'
+  year: 1620
+  max_words: 50000
+- title: New Atlantis
+  type: book
+  source: gutenberg
+  ref: '2434'
+  year: 1627

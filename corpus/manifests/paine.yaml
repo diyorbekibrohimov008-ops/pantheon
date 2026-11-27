@@ -1,0 +1,24 @@
+id: paine
+name: Thomas Paine
+author_dates:
+- 1737
+- 1809
+aliases_in_catalog:
+- Paine
+- Thomas Paine
+works:
+- title: Common Sense
+  type: essay
+  source: gutenberg
+  ref: '147'
+  year: 1776
+- title: The Writings of Thomas Paine — Volume 1
+  type: essay
+  source: gutenberg
+  ref: '3741'
+  max_words: 80000
+- title: The Writings of Thomas Paine — Volume 2
+  type: essay
+  source: gutenberg
+  ref: '3742'
+  max_words: 80000

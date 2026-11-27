@@ -1,0 +1,13 @@
+id: feynman
+name: Richard Feynman
+author_dates:
+- 1918
+- 1988
+aliases_in_catalog:
+- Feynman
+- Richard Feynman
+works:
+- title: Private Texts
+  type: book
+  source: private
+  ref: feynman

@@ -1,0 +1,31 @@
+id: machiavelli
+name: Niccolò Machiavelli
+author_dates: [1469, 1527]
+aliases_in_catalog:
+  - "Machiavelli, Niccolò"
+  - "Machiavelli, Niccolo"
+works:
+  - title: The Prince
+    type: book
+    source: gutenberg
+    ref: "1232"
+    translator: W. K. Marriott
+    year: 1908
+  - title: Discourses on the First Decade of Titus Livius
+    type: book
+    source: gutenberg
+    ref: "10827"
+    translator: Ninian Hill Thomson
+    year: 1883
+  - title: History of Florence and of the Affairs of Italy
+    type: book
+    source: gutenberg
+    ref: "2464"
+    year: 1901
+  - title: The Seven Books on the Art of War
+    original_title: Dell'arte della guerra
+    type: book
+    source: archive
+    ref: "MachiavelliNiccoloTheSevenBooksOnTheArtOfWarEN152089P."
+    translator: Henry Neville
+    year: 1521

@@ -1,0 +1,13 @@
+id: sam-walton
+name: Sam Walton
+author_dates:
+- 1918
+- 1992
+aliases_in_catalog:
+- Sam Walton
+- Walton
+works:
+- title: Private Texts
+  type: book
+  source: private
+  ref: sam-walton

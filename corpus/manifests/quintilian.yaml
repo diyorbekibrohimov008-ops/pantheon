@@ -1,0 +1,20 @@
+id: quintilian
+name: Quintilian
+author_dates:
+- 35
+- 100
+aliases_in_catalog:
+- Quintilian
+- Marcus Fabius Quintilianus
+works:
+- title: Quintilian's Institutes of Oratory, Vol. 1
+  type: book
+  source: archive
+  ref: quintiliansinst00watsgoog
+  translator: John Selby Watson
+  year: 1856
+  max_words: 80000
+- title: Private Texts
+  type: book
+  source: private
+  ref: quintilian

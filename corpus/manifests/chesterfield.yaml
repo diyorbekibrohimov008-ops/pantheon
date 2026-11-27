@@ -1,0 +1,25 @@
+id: chesterfield
+name: Lord Chesterfield
+author_dates:
+- 1694
+- 1773
+aliases_in_catalog:
+- Chesterfield
+- Lord Chesterfield
+- Philip Stanhope
+works:
+- title: Letters to His Son (1746-47)
+  type: letters
+  source: gutenberg
+  ref: '3351'
+  year: 1774
+- title: Letters to His Son (1748)
+  type: letters
+  source: gutenberg
+  ref: '3352'
+  year: 1774
+- title: Letters to His Son (1749)
+  type: letters
+  source: gutenberg
+  ref: '3353'
+  year: 1774

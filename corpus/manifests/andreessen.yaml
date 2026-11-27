@@ -1,0 +1,14 @@
+id: andreessen
+name: Marc Andreessen
+author_dates:
+- 1971
+- null
+aliases_in_catalog:
+- Marc Andreessen
+- Andreessen
+- pmarca
+works:
+- title: Private Texts
+  type: essay
+  source: private
+  ref: andreessen

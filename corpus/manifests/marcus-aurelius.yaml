@@ -1,0 +1,16 @@
+id: marcus-aurelius
+name: Marcus Aurelius
+author_dates:
+- 121
+- 180
+aliases_in_catalog:
+- Marcus Aurelius
+- Marcus
+- Aurelius
+works:
+- title: Meditations (Thoughts of Marcus Aurelius Antoninus)
+  type: notebook
+  source: gutenberg
+  ref: '15877'
+  translator: George Long
+  year: 1862

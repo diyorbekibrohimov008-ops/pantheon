@@ -1,0 +1,43 @@
+id: tolstoy
+name: Leo Tolstoy
+author_dates:
+- 1828
+- 1910
+aliases_in_catalog:
+- Tolstoy
+- Leo Tolstoy
+- Lev Tolstoy
+works:
+- title: War and Peace
+  type: book
+  source: gutenberg
+  ref: '2600'
+  translator: Louise & Aylmer Maude
+  year: 1922
+  max_words: 150000
+- title: Anna Karenina
+  type: book
+  source: gutenberg
+  ref: '1399'
+  translator: Constance Garnett
+  year: 1901
+  max_words: 150000
+- title: The Kingdom of God Is Within You
+  type: book
+  source: gutenberg
+  ref: '4602'
+  translator: Constance Garnett
+  year: 1894
+- title: My Confession
+  type: book
+  source: archive
+  ref: myconfessioncrit00tols
+  translator: Leo Wiener
+  year: 1904
+  max_words: 60000
+- title: My Religion
+  type: book
+  source: gutenberg
+  ref: '43794'
+  translator: Huntington Smith
+  year: 1885

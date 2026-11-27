@@ -1,0 +1,24 @@
+id: mahmud-qoshgariy
+name: Mahmud Qoshg'ariy
+author_dates: [1005, 1102]
+aliases_in_catalog:
+  - "Mahmud al-Kashgari"
+  - "Mahmud al-Kashghari"
+  - "Kashgari"
+works:
+  - title: "Compendium of the Turkic Dialects (Diwan Lughat al-Turk, Part I)"
+    original_title: "ديوان لغات الترك"
+    type: book
+    source: archive
+    ref: "CompendiumOfTheTurkicDialectsPart1-MahmudAl-Kashghari"
+    translator: "Robert Dankoff & James Kelly"
+    year: 1982
+    max_words: 120000
+  - title: "Compendium of the Turkic Dialects (Diwan Lughat al-Turk, Part II)"
+    original_title: "ديوان لغات الترك"
+    type: book
+    source: archive
+    ref: "CompendiumOfTheTurkicDialectsPartII-MahmudAl-Kashghari"
+    translator: "Robert Dankoff & James Kelly"
+    year: 1984
+    max_words: 120000

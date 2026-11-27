@@ -1,0 +1,16 @@
+id: franklin
+name: Benjamin Franklin
+author_dates: [1706, 1790]
+aliases_in_catalog:
+  - "Franklin, Benjamin"
+works:
+  - title: The Autobiography of Benjamin Franklin
+    type: book
+    source: gutenberg
+    ref: "20203"
+    year: 1791
+  - title: The Way to Wealth
+    type: essay
+    source: gutenberg
+    ref: "148"
+    year: 1758

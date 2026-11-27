@@ -1,0 +1,19 @@
+id: bernays
+name: Edward Bernays
+author_dates:
+- 1891
+- 1995
+aliases_in_catalog:
+- Bernays
+- Edward Bernays
+works:
+- title: Crystallizing Public Opinion
+  type: book
+  source: gutenberg
+  ref: '61364'
+  year: 1923
+- title: Propaganda
+  type: book
+  source: gutenberg
+  ref: '78634'
+  year: 1928

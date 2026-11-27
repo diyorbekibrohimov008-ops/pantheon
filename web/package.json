@@ -1,0 +1,43 @@
+{
+  "name": "pantheon-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build && node scripts/sw-manifest.ts",
+    "start": "next start",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "validate:personas": "node scripts/validate-personas.ts"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "@mlc-ai/web-llm": "^0.2.89",
+    "@ricky0123/vad-web": "^0.0.31",
+    "@vercel/blob": "^2.9.0",
+    "fflate": "^0.8.3",
+    "idb": "^8.0.4",
+    "jose": "^6.2.18",
+    "kokoro-js": "^1.2.1",
+    "minisearch": "^7.2.0",
+    "next": "^16.4.6",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.20.0",
+    "typescript": "^5.8.3",
+    "vitest": "^5.1.1"
+  },
+  "overrides": {
+    "zod": "^4.6.6",
+    "@huggingface/transformers": "^4.3.2"
+  }
+}

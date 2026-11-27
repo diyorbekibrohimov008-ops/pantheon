@@ -1,0 +1,17 @@
+id: confucius
+name: Confucius (Kongzi)
+author_dates:
+- -551
+- -479
+aliases_in_catalog:
+- Confucius
+- Kongzi
+- Master Kong
+works:
+- title: The Analects of Confucius
+  type: dialogue
+  source: gutenberg
+  ref: '3330'
+  translator: James Legge
+  year: 1861
+  note: Compiled by his disciples

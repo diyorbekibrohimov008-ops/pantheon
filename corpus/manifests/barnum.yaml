@@ -1,0 +1,21 @@
+id: barnum
+name: P. T. Barnum
+author_dates:
+- 1810
+- 1891
+aliases_in_catalog:
+- Barnum
+- P. T. Barnum
+- Phineas Taylor Barnum
+works:
+- title: The Art of Money Getting
+  type: book
+  source: gutenberg
+  ref: '8581'
+  year: 1880
+- title: The Humbugs of the World
+  type: book
+  source: gutenberg
+  ref: '26640'
+  year: 1865
+  max_words: 60000

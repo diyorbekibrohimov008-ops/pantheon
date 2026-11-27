@@ -1,0 +1,13 @@
+id: robert-greene
+name: Robert Greene
+author_dates:
+- 1959
+- null
+aliases_in_catalog:
+- Robert Greene
+- Greene
+works:
+- title: Private Texts
+  type: book
+  source: private
+  ref: robert-greene

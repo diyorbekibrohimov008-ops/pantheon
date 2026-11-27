@@ -1,0 +1,15 @@
+id: ada-lovelace
+name: Ada Lovelace
+author_dates:
+- 1815
+- 1852
+aliases_in_catalog:
+- Ada Lovelace
+- Lovelace
+- Augusta Ada King
+works:
+- title: Sketch of the Analytical Engine with Notes A-G
+  type: paper
+  source: url
+  ref: https://www.fourmilab.ch/babbage/sketch.html
+  year: 1843

@@ -1,0 +1,13 @@
+id: reid-hoffman
+name: Reid Hoffman
+author_dates:
+- 1967
+- null
+aliases_in_catalog:
+- Reid Hoffman
+- Hoffman
+works:
+- title: Private Texts
+  type: book
+  source: private
+  ref: reid-hoffman

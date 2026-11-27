@@ -1,0 +1,22 @@
+id: han-fei
+name: Han Fei (Han Feizi)
+author_dates:
+- -280
+- -233
+aliases_in_catalog:
+- Han Fei
+- Han Feizi
+works:
+- title: Han Feizi (Core Statecraft & Legalist Treatises)
+  original_title: 韓非子
+  type: book
+  source: wikisource
+  ref: 韓非子
+  lang: zh
+  wikisource_lang: zh
+  max_words: 24000
+  translator: TranslateGemma 4B (from Classical Chinese)
+- title: Private Texts
+  type: book
+  source: private
+  ref: han-fei

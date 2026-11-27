@@ -1,0 +1,13 @@
+id: bezos
+name: Jeff Bezos
+author_dates:
+- 1964
+- null
+aliases_in_catalog:
+- Bezos
+- Jeff Bezos
+works:
+- title: Private Texts
+  type: letters
+  source: private
+  ref: bezos
